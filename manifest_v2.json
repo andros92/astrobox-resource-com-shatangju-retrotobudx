@@ -7,7 +7,11 @@
     "preview": [
       "media/1.png",
       "media/0.png",
-      "media/notice.png"
+      "media/notice.png",
+      "media/pro-intro.png",
+      "media/pro-select.png",
+      "media/pro-game.png",
+      "media/pro-catplay.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
@@ -18,7 +22,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "安卓同步器下载（请先转存）",
+      "url": "https://pan.quark.cn/s/3e2361b5d28a",
+      "icon": "download"
+    }
+  ],
   "downloads": {
     "xmrw5": {
       "version": "1.0.2",
